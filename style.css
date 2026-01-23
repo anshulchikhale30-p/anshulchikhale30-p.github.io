@@ -163,3 +163,22 @@ footer {
         font-size: 1.6rem;
     }
 }
+/* ===== Dark Mode ===== */
+body.dark {
+    background-color: #0a192f;
+    color: #ccd6f6;
+}
+
+body.dark .card {
+    background-color: #112240;
+    color: #ccd6f6;
+}
+
+body.dark h2 {
+    color: #64ffda;
+}
+
+body.dark footer {
+    background-color: #020c1b;
+}
+
