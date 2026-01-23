@@ -181,4 +181,14 @@ body.dark h2 {
 body.dark footer {
     background-color: #020c1b;
 }
+body.dark .contact p {
+    color: #e6f1ff;   /* light text */
+}
 
+body.dark .contact a {
+    color: #64ffda;   /* accent color */
+}
+
+body.dark .contact a:hover {
+    color: #a7fff1;
+}
