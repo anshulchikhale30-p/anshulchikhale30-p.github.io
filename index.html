@@ -1,240 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-    <button id="themeToggle">🌙</button>
-    <script>
-    document.getElementById("themeToggle").onclick = () => {
-        document.body.classList.toggle("dark");
-    };
-</script>
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anshul Chikhale | ECE Portfolio</title>
 
-    
-    <link rel="stylesheet" href="style.css">
-    
-    <style>
-        :root {
-            --primary: #0a192f;
-            --secondary: #112240;
-            --accent: #64ffda;
-            --bg: #f5f7fa;
-            --text: #333;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Segoe UI", Tahoma, sans-serif;
-        }
-<script src="script.js"></script>
-        body {
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-        }
-
-        /* ===== Header / Hero ===== */
-        header 
-        <button id="themeToggle">🌙</button>
-             {
-            background: linear-gradient(135deg, #0a192f, #112240);
-            color: white;
-            padding: 80px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-        }
-
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-
-        nav {
-            margin-top: 25px;
-        }
-
-        nav a {
-            color: var(--accent);
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 600;
-            transition: opacity 0.3s;
-        }
-
-        nav a:hover {
-            opacity: 0.7;
-        }
-
-        /* ===== Sections ===== */
-        section {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-        }
-
-        h2 {
-            color: var(--primary);
-            margin-bottom: 15px;
-            font-size: 2rem;
-        }
-
-        /* ===== Skills ===== */
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 15px;
-        }
-
-        .skills span {
-            background: var(--secondary);
-            color: white;
-            padding: 10px 15px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            transition: transform 0.3s;
-        }
-
-        .skills span:hover {
-            transform: scale(1.05);
-            background: var(--primary);
-        }
-
-        /* ===== Projects ===== */
-        .project {
-            margin-bottom: 15px;
-        }
-
-        .project strong {
-            color: var(--secondary);
-        }
-
-        /* ===== Contact ===== */
-        .contact a {
-            color: var(--secondary);
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .contact a:hover {
-            text-decoration: underline;
-        }
-
-        /* ===== Footer ===== */
-        footer {
-            background: var(--primary);
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 60px;
-        }
-
-        /* ===== Responsive ===== */
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 2.2rem;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 8px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+    <!-- ===== Header / Hero ===== -->
+    <header class="hero">
+        <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
 
-<header>
-    <h1>Anshul Chikhale</h1>
-    <p>Electronics & Communication Engineering Student</p>
+        <h1>Anshul Chikhale</h1>
+        <p>Electronics & Communication Engineering Student</p>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<section id="about">
-    <div class="card">
-        <h2>About Me</h2>
-        <p>
-            I am an Electronics and Communication Engineering (ECE) student with a strong interest in
-            electronics, communication systems, and emerging technologies. I enjoy building practical
-            projects and continuously improving my technical skills.
-        </p>
-    </div>
-</section>
+    <!-- ===== About ===== -->
+    <section id="about" class="fade-up">
+        <div class="card">
+            <h2>🧠 About Me</h2>
+            <p>
+                I am an Electronics and Communication Engineering (ECE) student with a strong interest
+                in electronics, communication systems, and emerging technologies. I enjoy building
+                practical projects and continuously improving my technical skills.
+            </p>
 
-<section id="education">
-    <div class="card">
-        <h2>Education</h2>
-        <p><strong>Bachelor of Engineering (B.E.) – Electronics & Communication Engineering</strong></p>
-        <p>2025 – 2029</p>
-        <p>
-            Currently pursuing my undergraduate degree with a focus on core ECE subjects,
-            hands-on learning, and technical development.
-        </p>
-    </div>
-</section>
-
-<section id="skills">
-    <div class="card">
-        <h2>Skills</h2>
-        <div class="skills">
-            <span>Electronics Fundamentals</span>
-            <span>Digital Electronics</span>
-            <span>Communication Systems</span>
-            <span>C Programming (Basic)</span>
-            <span>HTML</span>
-            <span>CSS</span>
+            <a href="resume.pdf" class="resume-btn" download>📄 Download Resume</a>
         </div>
-    </div>
-</section>
+    </section>
 
-<section id="projects">
-    <div class="card">
-        <h2>Projects</h2>
-        <div class="project">
-            <p><strong>Mini ECE Project</strong> – Academic electronics-based project focused on practical implementation.</p>
+    <!-- ===== Education ===== -->
+    <section id="education" class="fade-up">
+        <div class="card">
+            <h2>🎓 Education</h2>
+            <p><strong>Bachelor of Engineering (B.E.) – Electronics & Communication Engineering</strong></p>
+            <p>2025 – 2029</p>
+            <p>
+                Focused on core ECE subjects, hands-on learning, and technical problem solving.
+            </p>
         </div>
-        <div class="project">
-            <p><strong>Personal Portfolio Website</strong> – Designed and developed using modern HTML and CSS.</p>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="fade-up">
+        <div class="card">
+            <h2>🛠 Skills</h2>
+            <div class="skills">
+                <span>Electronics Fundamentals</span>
+                <span>Digital Electronics</span>
+                <span>Communication Systems</span>
+                <span>C Programming (Basic)</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section id="contact">
-    <div class="card contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:anshulchikhale30p@gmail.com">anshulchikhale30p@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/anshulchikhale30-p" target="_blank">anshulchikhale30-p</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/anshul-chikhale-8a4a4b312/" target="_blank">Anshul Chikhale</a></p>
-    </div>
-</section>
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="fade-up">
+        <div class="card">
+            <h2>🚀 Projects</h2>
+            <p><strong>Mini ECE Project</strong> – Electronics-based academic project with practical implementation.</p>
+            <p><strong>Personal Portfolio Website</strong> – Built using modern HTML, CSS, and JavaScript.</p>
+        </div>
+    </section>
 
-<footer>
-    <p>© 2026 Anshul Chikhale | ECE Portfolio</p>
-</footer>
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="fade-up">
+        <div class="card contact">
+            <h2>📬 Contact</h2>
+            <p>📧 Email: <a href="mailto:anshulchikhale30p@gmail.com">anshulchikhale30p@gmail.com</a></p>
+            <p>💻 GitHub: <a href="https://github.com/anshulchikhale30-p" target="_blank">anshulchikhale30-p</a></p>
+            <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/anshul-chikhale-8a4a4b312/" target="_blank">Anshul Chikhale</a></p>
+        </div>
+    </section>
 
+    <footer>
+        <p>© 2026 Anshul Chikhale | ECE Portfolio</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
 </body>
 </html>
