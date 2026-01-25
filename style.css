@@ -137,3 +137,19 @@ body.dark .contact a {
         margin: 10px 0;
     }
 }
+nav a.active {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+}
+#scrollTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 12px 14px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #000;
+    cursor: pointer;
+    display: none;
+}
